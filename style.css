@@ -1,0 +1,10 @@
+body {
+    background-color: rgb(40, 191, 218);
+    font-family: Arial, Helvetica, sans-serif;
+      background-image: url('./de.png'); /* Substitua pelo caminho da sua imagem de fundo */
+      background-size: cover;      /* Faz a imagem cobrir a tela toda sem distorcer */
+      background-position: center; /* Centraliza a imagem */
+      background-attachment: fixed; /* A imagem não corre quando você rola a página */
+      height: 100vh;               /* Garante que o fundo ocupe toda a altura da tela */
+      margin: 0;
+}
